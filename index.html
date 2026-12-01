@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+
+<html lang="ko">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Welcome to Gunwoo Kim&#39;s website.">
+<link rel="canonical" href="https://kimgunwoo.net">
+<meta property="og:site_name" content="Gunwoo Kim">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gunwoo Kim">
+<meta property="og:description" content="Welcome to Gunwoo Kim&#39;s website.">
+<meta property="og:url" content="https://kimgunwoo.net">
+<meta property="og:locale" content="ko">
+
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Gunwoo Kim">
+<meta name="twitter:description" content="Welcome to Gunwoo Kim&#39;s website.">
+
+
+
+  <title>Gunwoo Kim</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="https://kimgunwoo.net/img/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="https://kimgunwoo.net/img/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="https://kimgunwoo.net/img/apple-touch-icon.png">
+  
+  <style>
+
+  /* light mode colors */
+  body {
+    --primary-color: #5871a2;
+    --primary-pale-color: #5871a233;
+    --primary-decoration-color: #5871a210;
+    --bg-color: #ffffff;
+    --text-color: #2f3030;
+    --text-pale-color: #767676;
+    --text-decoration-color: #a9a9a9;
+    --highlight-mark-color: #5f75b020;
+
+    --callout-note-color: #5871a2;
+    --callout-tip-color: #268556;
+    --callout-important-color: #885fc9;
+    --callout-warning-color: #ab6632;
+    --callout-caution-color: #c64e4e;
+  }
+
+  /* dark mode colors */
+  body.dark {
+    --primary-color: #6f8fd1;
+    --primary-pale-color: #6f8fd166;
+    --primary-decoration-color: #6f8fd112;
+    --bg-color: #1c1c1c;
+    --text-color: #c1c1c1;
+    --text-pale-color: #848484;
+    --text-decoration-color: #5f5f5f;
+    --highlight-mark-color: #8296cb3b;
+
+    --callout-note-color: #6f8fd1;
+    --callout-tip-color: #47976f;
+    --callout-important-color: #9776cd;
+    --callout-warning-color: #ad7a52;
+    --callout-caution-color: #d06161;
+  }
+
+  /* typography */
+  body {
+    --main-font: ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    --code-font: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+    --homepage-max-width: 768px;
+    --main-max-width: 768px;
+    --avatar-size: 60px;
+    --font-size: 16px;
+    --line-height: 1.75;
+    --img-border-radius: 0px;
+    --detail-border-radius: 0px;
+    --dark-mode-img-brightness: 0.75;
+    --dark-mode-chart-brightness: 0.75;
+    --inline-code-border-radius: 2px;
+    --inline-code-bg-color: var(--primary-decoration-color);
+    --block-code-border-radius: 0px;
+    --block-code-border-color: var(--primary-color);
+    --detail-border-color: var(--primary-color);
+  }
+
+</style>
+
+  <link rel="stylesheet" href="https://kimgunwoo.net/main.css">
+  
+
+
+
+
+  
+</head>
+
+<body class="homepage">
+  
+  <script>
+    const theme = sessionStorage.getItem('theme');
+    const match = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    if ((theme && theme == 'dark') || (!theme && match)) {
+      document.body.classList.add('dark');
+      const hl = document.querySelector('link#hl');
+      if (hl) hl.href = 'https://kimgunwoo.net/giallo-dark.css';
+    }
+  </script>
+  
+  
+<div id="wrapper">
+  <main>
+    <section id="info">
+      
+      <div id="text">
+        <div>
+          <span id="name"></span>
+          
+        </div>
+        
+      </div>
+    </section>
+    <section id="links">
+      <div id="left">
+        
+        
+        <a href="https://kimgunwoo.net/posts" class="instant">블로그</a>
+        
+        
+      </div>
+      <div id="right">
+        
+        
+        
+        
+        <button id="theme-toggle" aria-label="theme switch">
+          <span class="moon-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18"><path d="M10 7C10 10.866 13.134 14 17 14C18.9584 14 20.729 13.1957 21.9995 11.8995C22 11.933 22 11.9665 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C12.0335 2 12.067 2 12.1005 2.00049C10.8043 3.27098 10 5.04157 10 7ZM4 12C4 16.4183 7.58172 20 12 20C15.0583 20 17.7158 18.2839 19.062 15.7621C18.3945 15.9187 17.7035 16 17 16C12.0294 16 8 11.9706 8 7C8 6.29648 8.08133 5.60547 8.2379 4.938C5.71611 6.28423 4 8.9417 4 12Z" fill="currentColor"></path></svg>
+</span>
+          <span class="sun-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18"><path d="M12 18C8.68629 18 6 15.3137 6 12C6 8.68629 8.68629 6 12 6C15.3137 6 18 8.68629 18 12C18 15.3137 15.3137 18 12 18ZM12 16C14.2091 16 16 14.2091 16 12C16 9.79086 14.2091 8 12 8C9.79086 8 8 9.79086 8 12C8 14.2091 9.79086 16 12 16ZM11 1H13V4H11V1ZM11 20H13V23H11V20ZM3.51472 4.92893L4.92893 3.51472L7.05025 5.63604L5.63604 7.05025L3.51472 4.92893ZM16.9497 18.364L18.364 16.9497L20.4853 19.0711L19.0711 20.4853L16.9497 18.364ZM19.0711 3.51472L20.4853 4.92893L18.364 7.05025L16.9497 5.63604L19.0711 3.51472ZM5.63604 16.9497L7.05025 18.364L4.92893 20.4853L3.51472 19.0711L5.63604 16.9497ZM23 11V13H20V11H23ZM4 11V13H1V11H4Z" fill="currentColor"></path></svg>
+</span>
+        </button>
+        
+      </div>
+    </section>
+    <section id="brief" class="prose">
+      <h1 id="gimgeonu"><strong>김건우</strong></h1>
+<p><a href="mailto:hoho@rabelais.kr">hoho@rabelais.kr</a></p>
+<p>대학에서 국어국문학과 컴퓨터과학을 전공하고 연극 배우, 연출, 소프트웨어 개발자로 일해 왔으며 현재 서점극장 라블레를 운영하고 있습니다. 수학과 문학, 연극과 컴퓨터를 오가며 유기체로서 자연과 인간이 할 수 있는 일과 형식 체계(formal system)로서 컴퓨터가 할 수 있는 일에 관해 탐구해 왔습니다.</p>
+<h1 id="yeongeug"><span style="text-decoration: underline;">연극</span></h1>
+<p><em>2026. 1</em> <strong>외투</strong> 주연, 연출 / 서점극장 라블레</p>
+<p><em>2025. 12</em> 입체낭독극 <strong>노파</strong> 주연, 연출 / 서점극장 라블레</p>
+<p><em>2025. 10</em> <strong>검은 수사</strong> 주연, 연출 / 서점극장 라블레</p>
+<p><em>2025. 8</em> <strong>시간의 배</strong> 조명디자인 / 서점극장 라블레<br />
+<em>혜화동1번지</em> (실패를 위한 실험실 참가작)</p>
+<p><em>2025. 1</em> <strong>외투</strong> 주연, 연출 / 서점극장 라블레<br />
+<em>혜화동1번지</em></p>
+<p><em>2024. 6</em> <strong>검은 수사</strong> 주연, 연출 / 서점극장 라블레</p>
+<p><em>2023. 12</em> <strong>외투</strong> 주연, 연출 / 서점극장 라블레</p>
+<p><em>2023. 8</em> <strong>검은 수사</strong> 주연, 연출 / 서점극장 라블레<br />
+(서울형 책방 참가작)</p>
+<p><em>2022. 12</em> <strong>외투</strong> 주연, 연출 / 서점극장 라블레</p>
+<p><em>2022. 10</em> <strong>외투</strong> 주연, 연출 / 서점극장 라블레<br />
+(서울형 책방 참가작)</p>
+<p><em>2020. 8</em> <strong>연기의 해로움에 대하여 3</strong> 출연 / 콜렉티브 뒹굴<br />
+<em>문화비축기지</em> (서울 프린지페스티벌 참가작)</p>
+<p><em>2019. 9</em> <strong>강령탈춤</strong> 상쇠, 연출 / 로맨틱용광로<br />
+<em>Tiyatro Medresesi, Türkiye</em> (튀르키예 MedFest 참가작)</p>
+<p><em>2019. 8-12</em> <strong>미스 미얄</strong> 출연 / 로맨틱용광로<br />
+<em>서울 경기 문화 소외 지역</em> (신나는 예술여행)</p>
+<p><em>2014.3</em> <strong>날이 갈수록</strong> 연출 / 프로젝트 날로 &amp; 아르코미술관<br />
+<em>마로니에 공원</em></p>
+<p><em>2013. 12</em> <strong>돌아온 박첨지</strong> 출연 / 극단 미추&amp;백수광부&amp;사니너머<br />
+<em>예술공간 서울</em></p>
+<p><em>2013. 10</em> <strong>니나</strong> 조연출 / 극단 백수광부<br />
+<em>예술공간 서울</em></p>
+<p><em>2013. 7</em> <strong>꼭두각시놀음</strong> 출연 / 극단 미추&amp;백수광부<br />
+<em>밀양연극촌 숲의 극장</em> (밀양여름공연예술축제 초청작)</p>
+<p><em>2013. 5-7</em> <strong>꼭두각시놀음</strong> 출연 / 극단 백수광부<br />
+<em>전국 문화 소외 지역</em> (신나는 예술여행)</p>
+<p><em>2012. 12</em> <strong>임차인</strong> 조연출 / 극단 백수광부<br />
+<em>정보소극장</em> (윤영선 페스티벌 참가작)</p>
+<p><em>2012. 10</em> <strong>나의처용은밤이면양들을사러마켓에간다</strong> 조연출 / 극단 백수광부<br />
+<em>밀양연극촌 우리동네극장</em> (밀양여름공연예술축제 초청작)</p>
+<p><em>2012. 6</em> <strong>과부들</strong> 출연 / 극단 백수광부<br />
+<em>아르코예술극장 대극장</em></p>
+<p><em>2012. 3</em> <strong>봄날</strong> 무대감독 / 극단 백수광부<br />
+<em>명동예술극장</em></p>
+<h1 id="yeonghwa"><span style="text-decoration: underline;">영화</span></h1>
+<p><em>2011</em> 단편 <strong>천국의 아이</strong> 주연</p>
+<h1 id="yeonjae"><span style="text-decoration: underline;">연재</span></h1>
+<p><em>2024-2025</em> <strong>도냐 키히데와 건초 판사의 비망록</strong></p>
+<h1 id="gaebal"><span style="text-decoration: underline;">개발</span></h1>
+<p><em>2022. 10</em> <strong>예약 폼과 잔여석 대시보드</strong> 개발<br />
+<em>AppsScript</em> / 서점극장 라블레</p>
+<p><em>2021. 10</em> 참여형 연극 <strong>배팅 로얄: 더 나은 미래편</strong> 베팅 시스템 개발<br />
+<em>React</em> / 콜렉티브 뒹굴<br />
+<em>아르코미술관</em> (아르코 융복합 예술 페스티벌 참가작)</p>
+<p><em>2021. 6</em> <strong>Po-tent City</strong> 관객 참여 소프트웨어 개발<br />
+<em>Wordpress</em> / Art Action Earwig<br />
+<em>문화비축기지</em></p>
+<p><em>2021. 4-6</em> <strong>Let Me In</strong> 인터렉티브 미디어 아트 작품 비대면 앱 개발<br />
+<em>Android, iOS, React Native</em> / Cinevolution<br />
+<em>Richmond, Canada</em> (미디어아트축제 Digital Carnival Z 참여작)</p>
+<p><em>2021. 3</em> <strong>간이 POS</strong> 개발<br />
+<em>AppsScript</em> / 서점극장 라블레</p>
+<p><em>2020. 12</em> <strong>서점극장 라블레 홈페이지</strong> 개발<br />
+<em>React, Gatsby</em> / 서점극장 라블레</p>
+<p><em>2020. 12</em> 이동형 오디오 연극 <strong>신의놀이</strong> 개발 PM<br />
+<em>Android</em> / 씨어터라이크<br />
+<em>명동 일대</em> (ART MUST GO ON 참가작)</p>
+<p><em>2020. 9</em> <strong>Home Squat Home</strong><br />
+<em>Android, iOS, React Native</em> / Art Action Earwig</p>
+<p><em>2020. 7</em> 예술교육 현장 앱 <strong>이시미를 찾아라</strong> 개발<br />
+<em>Android, AR</em> / 극단 백수광부<br />
+<em>강원도내 문화 소외 지역</em> (신나는예술여행)</p>
+<p><em>2019. 12</em> 참여형 연극 <strong>오퍼튜니티 넥스트</strong> 게임형 앱 개발<br />
+<em>Android, React Native</em> / 콜렉티브 뒹굴<br />
+<em>인사미술공간</em></p>
+<p><em>2018</em> 마이스 정보 플랫폼 <strong>고양 MICE ON</strong> 앱 개발<br />
+<em>Android, iOS, Digital Touch Stamp</em> / 킨터치 &amp; 고양CVB</p>
+<p><em>2017-2019</em> 글로벌 전시회 플랫폼 <strong>PaperlessExpo</strong> 앱 개발<br />
+<em>Android, iOS, Chat service, Digital Touch Stamp</em> / 킨터치</p>
+<p><em>2016-2017</em> 공유셔틀 서비스 <strong>Shuttling</strong> 웹사이트 개발<br />
+<em>Java, Spring, MySQL</em> / 물빛루트</p>
+<h1 id="gangyeon">강연</h1>
+<p><em>2026. 4. 11</em> <strong>라블레와 AI</strong> / 서점극장 라블레</p>
+<p><em>2024. 9. 7</em> <strong>도서관 비밀극장 『외투』</strong> / 자양한강도서관</p>
+<p><em>2024. 8</em> <strong>마포나루 사람들</strong> / 소금나루도서관</p>
+    </section>
+    
+  </main>
+  
+</div>
+
+  
+<script src="https://kimgunwoo.net/js/lightense.min.js"></script>
+
+
+
+  <script src="https://kimgunwoo.net/js/main.js"></script>
+</body>
+
+</html>
