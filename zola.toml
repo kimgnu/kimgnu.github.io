@@ -1,0 +1,39 @@
+# The URL the site will be built for
+base_url = "https://kimgunwoo.net"
+
+# Whether to automatically compile all Sass files in the sass directory
+compile_sass = true
+
+# Whether to build a search index to be used later on by a JavaScript library
+build_search_index = false
+
+theme = "serene"
+
+title = "Gunwoo Kim"
+description = "Welcome to Gunwoo Kim's website."
+
+default_language = "ko"
+
+[markdown]
+
+[markdown.highlighting]
+theme = "catppuccin-mocha"
+
+[slugify]
+paths = "on"
+taxonomies = "on"
+anchors = "on"
+
+[extra]
+# Put all your custom variables here
+not_found_error_text = "404 Not Found"
+not_found_recover_text = "홈으로"
+back_link_text = "뒤로"
+footer_copyright = "© 2026 Gunwoo Kim. AI training disallowed."
+name = ""
+nav = [
+  { name = "블로그", path = "/posts" },
+]
+date_format = "%Y년 %m월 %d일"
+links = ""
+color_scheme = "auto"
